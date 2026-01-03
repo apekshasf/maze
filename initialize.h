@@ -97,9 +97,7 @@ bool isvalidwall(int i)
         walls[i].floor < 0 || walls[i].floor >= FLOORS || walls[i].startwidth < 0 || walls[i].startwidth >= WIDTH ||
         walls[i].endwidth < 0 || walls[i].endwidth >= WIDTH || walls[i].startlength < 0 || walls[i].startlength >= LENGTH ||
         walls[i].endlength < 0 || walls[i].endlength >= LENGTH)
-    {
-        return false;
-    }
+    
     return true;
 }
 
